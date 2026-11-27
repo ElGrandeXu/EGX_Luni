@@ -1,4 +1,6 @@
-# Maxime Erard — AI Filmmaker & Creative Technologist
+# nothing is real, everything is pixel
+
+**Maxime Erard — AI Filmmaker & Creative Technologist**
 
 [Portfolio interactif](https://elgrandexu.github.io/EGX_Luni/) · [CV audiovisuel](https://elgrandexu.github.io/EGX_Luni/cv.html) · [CV historique](https://elgrandexu.github.io/maxime-erard-cv/)
 
@@ -10,18 +12,29 @@ Mon approche consiste à placer les outils d'intelligence artificielle au servic
 
 Je privilégie les modèles ouverts et les workflows personnalisés pour leur flexibilité, leur maîtrise des coûts et leur potentiel créatif. Mon objectif est de dépasser les limitations techniques des modèles par la qualité de la réalisation.
 
-## Selected works
+## Films
 
 Quatre hommages personnels, indépendants et non officiels à des univers cinématographiques et télévisuels qui nourrissent ma direction artistique.
 
-- **Pluribus** — 31 secondes
-- **Severance** — 47 secondes
-- **Parasite** — 56 secondes
-- **The White Lotus** — 50 secondes
+### Pluribus · 31 secondes
+
+https://github.com/user-attachments/assets/b5c63cb3-7015-4718-a8c2-2590c888d74c
+
+### Severance · 47 secondes
+
+https://github.com/user-attachments/assets/151e0663-37d8-4080-ba65-80b29bd3b0b3
+
+### Parasite · 56 secondes
+
+https://github.com/user-attachments/assets/6bafd8d5-39a1-4c5b-9b52-860bd4795bc5
+
+### The White Lotus · 50 secondes
+
+https://github.com/user-attachments/assets/08cc419c-dbc5-45fd-85a3-d74e72582e22
 
 Ces productions ont été réalisées individuellement, de la conception au montage final, à l'exception de la création musicale.
 
-**Temps de production : environ une demi-journée par vidéo.**
+**Temps de production : environ une demi-journée par vidéo.** Les lecteurs ci-dessus utilisent des copies légères ; les versions du portfolio restent disponibles sur le site.
 
 ## Production pipeline
 
