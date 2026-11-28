@@ -2,7 +2,7 @@
 
 **Maxime Erard — AI Filmmaker & Creative Technologist**
 
-## [▶ Découvrir le portfolio](https://elgrandexu.github.io/EGX_Luni/)
+## [\[ Découvrir le portfolio \]](https://elgrandexu.github.io/EGX_Luni/)
 
 **Visionner les films sur le site dédié.**
 
